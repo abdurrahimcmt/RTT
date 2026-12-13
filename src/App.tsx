@@ -1,13 +1,18 @@
-import './App.css'
+import Dashboard from "./components/Dashboard";
+import Footer from "./components/Footer";
+import Navbar from "./components/Navbar";
+import Sidebar from "./components/Sidebar";
 
 function App() {
 
   return (
     <>
     <div>
-      <h2 className="text-3xl font-bold text-blue-500 underline">
-        Hello world!
-      </h2>
+        <h2>React Tailwind Template</h2>
+        <Navbar />
+        <Sidebar />
+        <Dashboard />
+        <Footer />
     </div>
     </>
   )
